@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: "${DB_URL:jdbc:mysql://localhost:3306/mydatabase}"
+    username: "${DB_USERNAME:myuser}"
+    password: "${DB_PASSWORD:mypassword}"
+    driver-class-name: "com.mysql.cj.jdbc.Driver"
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+trade:
+  reconsilation:
+    batch-size: 100
+    enable: true
+    provider-url: "${PROVIDER_URL:http://localhost:8080/provider}"
+
+
+
+
